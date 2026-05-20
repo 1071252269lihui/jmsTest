@@ -33,3 +33,4 @@ hs_err_pid*
 # 生产环境应使用环境变量，开发环境可使用本地配置
 # 如果需要提交模板，可创建 jms.properties.example
 src/main/resources/jms.properties
+.claude/
