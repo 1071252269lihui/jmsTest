@@ -1,0 +1,13 @@
+# JMS 配置文件模板
+# 复制此文件为 jms.properties 并填入实际值
+
+# ActiveMQ 连接地址
+jms.broker.url=tcp://localhost:61616
+
+# ActiveMQ 用户名和密码
+# 生产环境建议使用环境变量
+jms.username=your_username
+jms.password=your_password
+
+# 队列名称
+jms.queue.name=lihui02ling
